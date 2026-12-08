@@ -1,7 +1,8 @@
+
 body {
   margin: 0;
-  background-color: #121212;
-  color: #ffffff;
+  background: linear-gradient(135deg, #f8eee2, #e4eff7);
+  color: #594536;
   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
 
@@ -12,49 +13,69 @@ body {
   text-align: center;
 }
 
+/* ENCABEZADO */
 .encabezado {
   margin-bottom: 40px;
+  padding: 35px 20px;
+  background: linear-gradient(135deg, #d8b99a, #a9c8df);
+  border-radius: 25px;
+  box-shadow: 0 6px 18px rgba(89, 69, 54, 0.15);
 }
 
 .encabezado h1 {
-  font-size: 2.5rem;
+  font-size: 2.8rem;
   margin-bottom: 10px;
-  color: #ffb7b2;
+  color: #594536;
 }
 
+.encabezado p {
+  color: #604d40;
+  font-size: 1.1rem;
+}
+
+/* BOTÓN */
 .boton-recargar {
-  background-color: #ffb7b2;
-  color: #121212;
-  border: none;
-  padding: 12px 24px;
+  background: #8a654b;
+  color: white;
+  border: 2px solid #8a654b;
+  padding: 13px 26px;
   font-size: 1rem;
   font-weight: bold;
-  border-radius: 25px;
+  border-radius: 30px;
   cursor: pointer;
   margin-top: 15px;
-  transition: transform 0.2s;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 10px rgba(89, 69, 54, 0.2);
 }
 
 .boton-recargar:hover {
-  transform: scale(1.05);
+  background: #a9c8df;
+  color: #594536;
+  border-color: #a9c8df;
+  transform: translateY(-3px) scale(1.04);
 }
 
+/* GALERÍA */
 .galeria {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
-  gap: 20px;
+  gap: 22px;
+  margin-top: 30px;
 }
 
+/* TARJETAS */
 .tarjeta-gato {
-  background: #1e1e1e;
-  border-radius: 15px;
+  background: #fffaf4;
+  border: 2px solid #ead8c5;
+  border-radius: 20px;
   overflow: hidden;
-  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
-  transition: transform 0.3s;
+  box-shadow: 0 5px 15px rgba(89, 69, 54, 0.13);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
 .tarjeta-gato:hover {
-  transform: translateY(-5px);
+  transform: translateY(-7px);
+  box-shadow: 0 10px 22px rgba(89, 69, 54, 0.22);
 }
 
 .tarjeta-gato img {
@@ -62,4 +83,19 @@ body {
   height: 280px;
   object-fit: cover;
   display: block;
+}
+
+/* ADAPTACIÓN A CELULARES */
+@media (max-width: 600px) {
+  .contenedor {
+    padding: 20px 12px;
+  }
+
+  .encabezado h1 {
+    font-size: 2rem;
+  }
+
+  .galeria {
+    grid-template-columns: 1fr;
+  }
 }
